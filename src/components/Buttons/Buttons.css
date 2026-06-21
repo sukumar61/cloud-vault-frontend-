@@ -1,0 +1,18 @@
+.button-properties{
+     border:none;
+  padding:12px 24px;
+   border-radius:30px;
+
+  background: linear-gradient(
+    135deg,
+    #6c4cf1,
+    #31b5ff
+  );
+
+  color:white;
+  font-weight:600;
+  cursor:pointer;
+}
+.arrow-icon{
+  margin-left: 1rem;
+}

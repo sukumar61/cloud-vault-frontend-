@@ -1,0 +1,16 @@
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+}
+.navbar {
+  height: 80px;
+  background-color: lightgreen;
+}
+.dashboard-content {
+  background-color: lightcoral;
+  min-height: calc(100vh - 80px);
+}

@@ -1,0 +1,13 @@
+.hero-heading{
+    color: black;
+}
+.Home-hero-content{
+margin-top: 4rem;
+height: 80%;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+gap: 1.5rem;
+
+}
