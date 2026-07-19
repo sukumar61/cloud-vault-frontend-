@@ -11,6 +11,32 @@
   background-color: lightgreen;
 }
 .dashboard-content {
-  background-color: lightcoral;
-  min-height: calc(100vh - 80px);
+    padding: 30px;
+}
+.dashboard-content h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+
+}
+
+.dashboard-content p {
+  color: #6b7280;
+  font-size: 16px;
+}
+.new-folder-btn {
+    margin-top: 20px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    background-color: #4f46e5;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.new-folder-btn:hover {
+    background-color: #4338ca;
 }
